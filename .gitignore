@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.cursor/
+
+# Node (if you ever add a build step)
+node_modules/
