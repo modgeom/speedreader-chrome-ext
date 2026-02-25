@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpeedReader for Claude — Privacy Policy</title>
+  <style>
+    body { max-width: 680px; margin: 60px auto; font-family: system-ui, sans-serif; line-height: 1.7; color: #222; padding: 0 24px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 16px; margin-top: 36px; }
+    p, li { font-size: 15px; color: #444; }
+    footer { margin-top: 60px; font-size: 13px; color: #999; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — SpeedReader for Claude</h1>
+  <p><strong>Last updated: February 2026</strong></p>
+
+  <h2>Overview</h2>
+  <p>SpeedReader for Claude is a browser extension that displays Claude's responses using rapid serial visual presentation (RSVP). This policy describes how the extension handles data.</p>
+
+  <h2>Data collection</h2>
+  <p>SpeedReader does not collect, store, transmit, or share any personal data. Specifically:</p>
+  <ul>
+    <li>No browsing history is recorded</li>
+    <li>No conversation content is logged or sent anywhere</li>
+    <li>No analytics or telemetry are collected</li>
+    <li>No account or login is required</li>
+  </ul>
+
+  <h2>How the extension works</h2>
+  <p>SpeedReader intercepts Claude's streaming API responses locally within your browser to extract text tokens for display. This interception happens entirely on your device. Response content is read transiently to power the word display and is never written to disk or transmitted to any server.</p>
+
+  <h2>Local storage</h2>
+  <p>The extension saves two preference values to your browser's local extension storage: your chosen reading speed (WPM) and panel width. This data never leaves your device and can be cleared at any time by removing the extension.</p>
+
+  <h2>Third-party services</h2>
+  <p>SpeedReader does not communicate with any third-party servers. It does not use analytics, crash reporting, or advertising services.</p>
+
+  <h2>Permissions</h2>
+  <p>The extension requests the following Chrome permissions:</p>
+  <ul>
+    <li><strong>activeTab</strong> — to interact with the currently open claude.ai tab</li>
+    <li><strong>scripting</strong> — to inject the RSVP panel into the page</li>
+    <li><strong>storage</strong> — to save WPM and panel width preferences locally</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be directed to the repository maintainer via GitHub.</p>
+
+  <footer>SpeedReader for Claude is an independent project and is not affiliated with Anthropic.</footer>
+</body>
+</html>
